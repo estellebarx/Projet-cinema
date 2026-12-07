@@ -1,0 +1,174 @@
+css
+/* Approche Mobile-First */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #0f172a;
+  color: #f8fafc;
+  line-height: 1.5;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  }
+
+header {
+  background-color: #1e293b;
+  padding: 1rem;
+  border-bottom: 1px solid #334155;
+}
+
+nav {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 1.5rem;
+}
+
+nav a {
+  color: #cbd5e1;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.375rem;
+}
+
+nav a[aria-current="page"],
+nav a:hover {
+  color: #ffffff;
+  background-color: #3b82f6;
+}
+
+nav a:focus-visible,
+article a:focus-visible,
+#load-more:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 2px;
+}
+
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+}
+
+h1 {
+  font-size: 1.75rem;
+  margin-bottom: 1.5rem;
+}
+
+#movies {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+article {
+  background-color: #1e293b;
+  border-radius: 0.75rem;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #334155;
+}
+
+article img {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  background-color: #020617;
+}
+
+article h2 {
+  font-size: 1.25rem;
+  margin: 1rem 1rem 0.5rem;
+}
+
+article p {
+  color: #94a3b8;
+  font-size: 0.9rem;
+  margin: 0 1rem 1rem;
+  flex: 1;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+article a {
+  display: block;
+  text-align: center;
+  background-color: #3b82f6;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.75rem;
+  margin: 0 1rem 1rem;
+  border-radius: 0.5rem;
+}
+
+article a:hover {
+  background-color: #2563eb;
+}
+
+#status {
+  text-align: center;
+  margin: 1.5rem 0;
+  color: #94a3b8;
+}
+
+#load-more {
+  display: block;
+  margin: 1.5rem auto 0;
+  padding: 0.75rem 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #10b981;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+#load-more:hover:not(:disabled) {
+  background-color: #059669;
+}
+
+#load-more:disabled {
+  background-color: #475569;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  background-color: #1e293b;
+  color: #94a3b8;
+  border-top: 1px solid #334155;
+  margin-top: 2rem;
+}
+
+/* Tablette */
+@media (min-width: 640px) {
+  #movies {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+  h1 {
+    font-size: 2.25rem;
+  }
+
+  #movies {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
