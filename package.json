@@ -3,8 +3,11 @@
   "version": "1.0.0",
   "description": "Projet Supinfo Cinéma",
   "main": "esbuild.config.js",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "node esbuild.config.js",
+    "watch": "node esbuild.config.js --watch",
+    "start": "npx serve dist -l 3000"
   },
   "repository": {
     "type": "git",
@@ -13,7 +16,6 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
   "bugs": {
     "url": "https://github.com/estellebarx/Projet-cinema/issues"
   },
