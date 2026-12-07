@@ -26,7 +26,7 @@ function copyStatic() {
   cpSync("src/search/search.html", "dist/search.html");
 
   cpSync("src/index/index.css", "dist/css/index.css");
-  cpSync("src/movie/movie.css", "dist/css/movie.css.css");
+  cpSync("src/movie/movie.css", "dist/css/movie.css");
   cpSync("src/search/search.css", "dist/css/search.css");
 
   cpSync("src/base.css", "dist/css/base.css");
