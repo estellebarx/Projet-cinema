@@ -1,0 +1,102 @@
+nav a:hover {
+  color: #ffffff;
+  background-color: #3b82f6;
+}
+
+#search-input {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border: 2px solid #333;
+  border-radius: 8px;
+  background: #16213e;
+  color: #fff;
+}
+
+#search-input:focus {
+  outline: none;
+  border-color: 2563eb;
+}
+
+#resultat {
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.card {
+  background: #16213e;
+  border-radius: 8px;
+  width: 160px;
+  overflow: hidden;
+}
+
+.card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  display: block;
+}
+
+.no-poster {
+  width: 100%;
+  height: 240px;
+  background: #333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #888;
+}
+
+.card .info {
+  padding: 10px;
+  text-align: center;
+}
+
+h3 {
+  font-size: 14px;
+  margin-bottom: 6px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.card a {
+  color: #93c5fd;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.card a:hover {
+  text-decoration: underline;
+}
+
+#load-more {
+  display: block;
+  margin: 1.5rem auto 0;
+  padding: 0.75rem 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #10b981;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+#load-more:hover {
+  background: #059669;
+}
+
+@media (min-width: 600px) {
+  #search-input {
+    max-width: 500px;
+  }
+  .card {
+    width: 180px;
+  }
+  .card img {
+    height: 260px;
+  }
+}
