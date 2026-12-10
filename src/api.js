@@ -1,4 +1,3 @@
-<<<<<<< Updated upstream
 const API_KEY = "d2a626e1";
 
 export async function fetchOMDb(paramètres) {
@@ -14,5 +13,4 @@ if (data.Response === "False") throw new Error(data.Error || "Film introuvable")
 return data;
 
 }
-=======
->>>>>>> Stashed changes
+
