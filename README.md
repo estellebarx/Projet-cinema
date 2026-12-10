@@ -7,7 +7,7 @@ Application web responsive développée pour un cinéma d'un petit village isol�
 ---
 
 ## Lien du dépôt GitHub
-**Dépôt :**  
+**Dépôt :*https://github.com/estellebarx/Projet-cinema*  
 *(Conformément aux consignes, le dépôt est maintenu en **privé** jusqu'à la clôture du rendu sur Moodle, puis basculé en **public** pour l'évaluation.)*
 
 ---
@@ -71,21 +71,24 @@ Projet-cinema/
 * **Clé API OMDb utilisée :** `d2a626e1` (configurée dans `src/api.js` pour les requêtes vers `https://omdbapi.com`).
 
 ### Étapes de lancement
-1. **Installer les dépendances du projet :**
-   ```bash
-   npm install
-   ```
+## Pour le correcteur
 
-2. **Compiler les sources et démarrer le serveur HTTP local :**
-   ```bash
-   npm start
-   ```
-   Cette commande génère automatiquement le dossier `dist/` via `esbuild` puis lance le serveur `serve` sur ce dossier.
+### Option A — Sans Node.js 
 
-3. **Accéder à l'application :**
-   Ouvrir l'URL affichée dans le terminal (par défaut `http://localhost:3000`).
+Ouvrir directement `dist/index.html` dans un navigateur.
 
-### Avec Live Server (VS Code)
-Si vous préférez utiliser l'extension **Live Server** :
-1. Exécutez `npm run build` dans le terminal pour générer le dossier `dist/`.
-2. Faites un clic droit sur **`dist/index.html`** dans VS Code, puis sélectionnez **Open with Live Server**.
+### Option B — Avec Node.js
+
+1. Ouvrir Git Bash dans le dossier du projet
+2. Lancer :
+
+```bash
+npm install
+npm run build
+npx live-server dist
+3. Ouvrir http://127.0.0.1:8080
+
+Et dans le script `zip`, **ne pas exclure** `dist/` :
+
+```json
+"zip": "zip -r rendu.zip . -x \"node_modules/*\" -x \"*.zip\""
