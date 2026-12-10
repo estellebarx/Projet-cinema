@@ -30,8 +30,9 @@ function copyStatic() {
   cpSync("src/search/search.css", "dist/css/search.css");
 
   cpSync("src/base.css", "dist/css/base.css");
+  cpSync("src/assets", "dist/assets", { recursive: true });
 
-  console.log("HTML et CSS copiés dans dist/");
+  console.log("HTML, CSS et assets copiés dans dist/");
 }
 
 if (isWatch) {
