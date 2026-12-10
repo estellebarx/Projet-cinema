@@ -95,11 +95,6 @@ npm run build
 npx live-server dist
 3. Ouvrir http://127.0.0.1:8080
 
-Et dans le script `zip`, **ne pas exclure** `dist/` :
-
-```json
-"zip": "zip -r rendu.zip . -x \"node_modules/*\" -x \"*.zip\""
-
 ## Recherche
 La barre de recherche nécessite un **minimum de 3 caractères** pour afficher des résultats.
 ````
