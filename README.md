@@ -7,7 +7,7 @@ Application web responsive développée pour un cinéma d'un petit village isol�
 ---
 
 ## Lien du dépôt GitHub
-**Dépôt :** https://github.com  
+**Dépôt :**  
 *(Conformément aux consignes, le dépôt est maintenu en **privé** jusqu'à la clôture du rendu sur Moodle, puis basculé en **public** pour l'évaluation.)*
 
 ---
