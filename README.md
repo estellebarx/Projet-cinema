@@ -48,10 +48,10 @@ Le projet a été réalisé en binôme avec une organisation par branches dédi�
 
 ## Architecture du projet
 
-```text
 Projet-cinema/
 ├── dist/                   # Dossier généré par esbuild (site prêt à être servi)
 ├── src/
+│   ├── assets/             # Ressources visuelles (logo du cinéma)
 │   ├── api.js              # Logique partagée des requêtes vers l'API OMDb
 │   ├── base.css            # Règles CSS communes et variables globales
 │   ├── index/              # HTML, CSS et JS de la page d'accueil
