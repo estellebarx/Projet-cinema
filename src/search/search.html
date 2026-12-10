@@ -3,12 +3,33 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Cinéma du village - Recherche</title>
+    <title>Cinéma du village - Rechercher</title>
     <link rel="stylesheet" href="css/base.css" />
     <link rel="stylesheet" href="css/search.css" />
+    <script src="js/search/search.js" defer></script>
   </head>
   <body>
-    <main></main>
-    <script src="js/search/search.js" defer></script>
+    <header>
+      <nav aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="search.html" aria-current="page">Rechercher</a>
+      </nav>
+    </header>
+
+    <main>
+      <h3>Rechercher un film</h3>
+      <input
+        type="text"
+        id="search-input"
+        placeholder="Saisir le nom du film"
+        autocomplete="off"
+      />
+      <div id="resultat"></div>
+      <button id="load-more">Charger plus</button>
+    </main>
+
+    <footer>
+      <p>Cinéma du village</p>
+    </footer>
   </body>
 </html>

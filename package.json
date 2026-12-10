@@ -7,7 +7,7 @@
   "scripts": {
     "build": "node esbuild.config.js",
     "watch": "node esbuild.config.js --watch",
-    "start": "npx serve dist -l 3000"
+    "start": "live-server dist"
   },
   "repository": {
     "type": "git",
@@ -22,6 +22,7 @@
   "homepage": "https://github.com/estellebarx/Projet-cinema#readme",
   "devDependencies": {
     "esbuild": "^0.28.2",
+    "live-server": "^1.2.2",
     "serve": "^14.2.8"
   },
   "allowScripts": {
